@@ -1,3 +1,21 @@
+# Infinitude of Wieferich primes
+
+## Original statement
+
+An odd prime $p$ is called a Wieferich prime if $2^{p-1} \equiv 1 \pmod{p^2}$.
+
+Are there infinitely many Wieferich primes?
+
+## Source or original work
+
+Richard Crandall, Karl Dilcher and Carl Pomerance. A Search for Wieferich and Wilson Primes, 1997. Section 3, first question on printed page 446.
+
+## Definitions and assumptions
+
+The variable $p$ ranges over odd primes in $\mathbb{N}$. The base is fixed at $2$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
