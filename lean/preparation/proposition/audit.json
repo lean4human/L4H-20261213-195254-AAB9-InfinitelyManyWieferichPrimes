@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零和一由素性排除。唯一偶素数二的左侧余数为二，右侧余数为一，显式奇性与上游隐式排除的范围相同。",
+      "clause": "definition-en",
+      "conclusion": "成员资格恰好是素性、奇性、指定同余三项同时成立。这与 1997 年论文第 433 页摘要中的定义一致。",
+      "definitions": "`Nat.ModEq` 的第一参数是模数，即候选素数的平方。其余参数为二的候选素数减一次方和一。自然数同余即两边的余数相等。",
+      "dependencies": "第 0 节的费马商乘回素数后给出二的幂减一，商是素数的倍数当且仅当该差是素数平方的倍数。固定上游定义第 73 至 77 行给出非零底数的整除与同余等价。",
+      "hypotheses": "`Nat.Prime p ∧ Odd p` 逐项对应素性和奇性。奇素数至少为三，故自然数减一给出普通的非负整数指数。",
+      "nonvacuity": "对 1093 和 3511 分别试除至平方根，并在各自的平方模数下计算幂，二者为奇素数且余数均为一。",
+      "quantifiers": "对集合中每个由内涵式绑定的自然数候选逐一判定成员资格，底数取常数二。",
+      "scope_and_credit": "定义取自 Crandall、Dilcher 和 Pomerance 期刊定稿第 433 页。模素数平方的判据归功于 Arthur Wieferich 的费马大定理第一情形工作。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零和一由素性排除。唯一偶素数二的左侧余数为二，右侧余数为一，显式奇性与上游隐式排除的范围相同。",
+      "clause": "definition-zh",
+      "conclusion": "成员资格恰好是素性、奇性、指定同余三项同时成立。这与 1997 年论文第 433 页摘要中的定义一致。",
+      "definitions": "`Nat.ModEq` 的第一参数是模数，即候选素数的平方。其余参数为二的候选素数减一次方和一。自然数同余即两边的余数相等。",
+      "dependencies": "第 0 节的费马商乘回素数后给出二的幂减一，商是素数的倍数当且仅当该差是素数平方的倍数。固定上游定义第 73 至 77 行给出非零底数的整除与同余等价。",
+      "hypotheses": "`Nat.Prime p ∧ Odd p` 逐项对应素性和奇性。奇素数至少为三，故自然数减一给出普通的非负整数指数。",
+      "nonvacuity": "对 1093 和 3511 分别试除至平方根，并在各自的平方模数下计算幂，二者为奇素数且余数均为一。",
+      "quantifiers": "对集合中每个由内涵式绑定的自然数候选逐一判定成员资格，底数取常数二。",
+      "scope_and_credit": "定义取自 Crandall、Dilcher 和 Pomerance 期刊定稿第 433 页。模素数平方的判据归功于 Arthur Wieferich 的费马大定理第一情形工作。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零、一和所有合数由素性排除。唯一偶素数二也在模四下同余失败。自然数域足以覆盖论文惯用的正素数。",
+      "clause": "assumptions-en",
+      "conclusion": "这些域限制筛出定义中的候选对象。应用模平方的同余条件后，才得到接受无穷性判断的集合。",
+      "definitions": "自然数素性和奇性分别由 `Nat.Prime` 和 `Odd` 表达。显式标成自然数的二确定幂的底数和对应运算类型。",
+      "dependencies": "固定上游把 `IsWieferichPrime` 定义为底数二的 `IsWieferichPrimeBase`。底数二满足同余等价所需的非零条件。上游第 86 至 89 行单独排除二。",
+      "hypotheses": "题面两项限制都保留。每个候选须为奇素数，底数固定为二。论文介绍费马大定理时的互素条件属于历史判据。",
+      "nonvacuity": "奇素数条件允许 1093 和 3511 两个有据可核的成员。对这两个数的底数二同余可分别直接计算。",
+      "quantifiers": "候选变量在集合内涵式中绑定于自然数。素性和奇性作为成员筛选条件，常数二没有额外的自由参数或量词。",
+      "scope_and_credit": "域和底数由 Crandall、Dilcher 和 Pomerance 第 433 页的定义支持。上游另列的任意底数和底数四十七问题各有自己的声明。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零、一和所有合数由素性排除。唯一偶素数二也在模四下同余失败。自然数域足以覆盖论文惯用的正素数。",
+      "clause": "assumptions-zh",
+      "conclusion": "这些域限制筛出定义中的候选对象。应用模平方的同余条件后，才得到接受无穷性判断的集合。",
+      "definitions": "自然数素性和奇性分别由 `Nat.Prime` 和 `Odd` 表达。显式标成自然数的二确定幂的底数和对应运算类型。",
+      "dependencies": "固定上游把 `IsWieferichPrime` 定义为底数二的 `IsWieferichPrimeBase`。底数二满足同余等价所需的非零条件。上游第 86 至 89 行单独排除二。",
+      "hypotheses": "题面两项限制都保留。每个候选须为奇素数，底数固定为二。论文介绍费马大定理时的互素条件属于历史判据。",
+      "nonvacuity": "奇素数条件允许 1093 和 3511 两个有据可核的成员。对这两个数的底数二同余可分别直接计算。",
+      "quantifiers": "候选变量在集合内涵式中绑定于自然数。素性和奇性作为成员筛选条件，常数二没有额外的自由参数或量词。",
+      "scope_and_credit": "域和底数由 Crandall、Dilcher 和 Pomerance 第 433 页的定义支持。上游另列的任意底数和底数四十七问题各有自己的声明。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "找到一个超过 3511 或任意单一固定门槛的例子只见证一次存在。穷尽任何固定上界以下的搜索仍留下未搜索的自然数。",
+      "clause": "infinitude-en",
+      "conclusion": "证明本命题即证明集合无限。证明其否定即证明该同一集合有限，经典地等价于给出一个覆盖全部合格素数的自然数上界。",
+      "definitions": "`Set.Infinite` 作用于由自然数奇素数与底数二的模平方同余共同定义的集合。定义本身产生一个闭合的 `Prop`。",
+      "dependencies": "已逐点核对冻结谓词和上游 `IsWieferichPrime` 的成员等价。对于相同的集合，取无限性或者对无限性取否定均保留真值。",
+      "hypotheses": "素性、奇性与同余均在集合内涵式中检验。命题没有关于已知例子的假设，也没有将搜索范围设为一个固定区间。",
+      "nonvacuity": "已知 1093 和 3511 均通过成员检验。否证仍需控制所有可能成员，证明也仍需给每一个界找到更大的成员。",
+      "quantifiers": "自然数子集无限等价于对每个自然数界都存在严格更大的合格素数。任一有界子集包含于有限初段，任一有限子集又有自然数上界。",
+      "scope_and_credit": "命题对应 1997 年论文第 446 页首句的第一问和 Formal Conjectures 固定源码第 44 至 47 行。论文同一句的存在问题另列。冻结项为数论开放问题。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "找到一个超过 3511 或任意单一固定门槛的例子只见证一次存在。穷尽任何固定上界以下的搜索仍留下未搜索的自然数。",
+      "clause": "infinitude-zh",
+      "conclusion": "证明本命题即证明集合无限。证明其否定即证明该同一集合有限，经典地等价于给出一个覆盖全部合格素数的自然数上界。",
+      "definitions": "`Set.Infinite` 作用于由自然数奇素数与底数二的模平方同余共同定义的集合。定义本身产生一个闭合的 `Prop`。",
+      "dependencies": "已逐点核对冻结谓词和上游 `IsWieferichPrime` 的成员等价。对于相同的集合，取无限性或者对无限性取否定均保留真值。",
+      "hypotheses": "素性、奇性与同余均在集合内涵式中检验。命题没有关于已知例子的假设，也没有将搜索范围设为一个固定区间。",
+      "nonvacuity": "已知 1093 和 3511 均通过成员检验。否证仍需控制所有可能成员，证明也仍需给每一个界找到更大的成员。",
+      "quantifiers": "自然数子集无限等价于对每个自然数界都存在严格更大的合格素数。任一有界子集包含于有限初段，任一有限子集又有自然数上界。",
+      "scope_and_credit": "命题对应 1997 年论文第 446 页首句的第一问和 Formal Conjectures 固定源码第 44 至 47 行。论文同一句的存在问题另列。冻结项为数论开放问题。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9f728386cc7ef6fcea82359239df98c00560a67f290e0f344684dbeb0f977b2b",
+  "repository": "lean4human/L4H-20261213-195254-AAB9-InfinitelyManyWieferichPrimes",
+  "reviewer_operation": "site-review-lsubeSe1wu8pzeamo11U34chH9vV4CJKHMs5XJcYAeU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "1997 年期刊定稿第 433 页给出完整定义，第 446 页第 3 节首句前半给出无穷性原问，后半另问是否存在更大的例子。登记和固定上游声明分别定位到前半问。上游定义把底数二的谓词写成素性及整除，非零底数的同余等价加上对素数二的直接排除，给出两个方向的成员对应。因此原问和冻结改写具有同样的无限性及其否定范围。论文中的有限搜索和统计启发、Dorais 与 Klyve 的有限搜索及 OEIS 的评论均未解决该闭合命题。van Doorn 与 Tao 的 arXiv 第二版第 1.6 节脚注 4 支持 2025 年 12 月 7 日的开放记载。来源署名给明确提问的三位论文作者，以 1997 作为来源年份。判据归功 Wieferich，两例分别归功 Meissner 和 Beeger，最初提问时间待考。固定上游标记 AMS 11，与中英文的数论学科和开放问题分类相符。",
+  "source_digest": "a99bbf3a7f53bfe5cd3841d86b5d5c05d1a157766e0dbce3ccdf77c3b9ad3346",
+  "target_id": "proposition"
+}
