@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "255449d8c51e51c96283b5d459e079c4051b138aeda51eafdefd31a918de9f95",
-      "source": {
-        "revision": "f9d423b186fa6efae592cea8e8c695257b270d0f",
-        "path": "README.md",
-        "sha256": "a99bbf3a7f53bfe5cd3841d86b5d5c05d1a157766e0dbce3ccdf77c3b9ad3346",
-        "authors": [
-          "Richard Crandall",
-          "Karl Dilcher",
-          "Carl Pomerance"
-        ],
-        "locator": "Section 3, Statistical considerations, first sentence, printed page 446. The abstract and Section 0 on printed page 433 define Wieferich primes.",
-        "prior_credit": "Arthur Wieferich established the congruence as a necessary condition in the first case of Fermat’s Last Theorem. Waldemar Meissner found 1093 in 1913, and N. G. W. H. Beeger found 3511 in 1922. Crandall, Dilcher and Pomerance explicitly asked the infinitude question in their 1997 article. The earliest posing date remains undetermined."
-      },
       "reading": {
         "en": {
           "statement": "An odd prime $p$ is called a Wieferich prime if $2^{p-1} \\equiv 1 \\pmod{p^2}$.\n\nAre there infinitely many Wieferich primes?",
@@ -37,7 +23,45 @@
           "title": "Wieferich 素数的无穷性",
           "value": "形式化目标明确固定底数、素性及模素数平方的同余。证明目标即可回答无穷性问题的肯定方向，证明其否定即可确定集合有限。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "零和一非素数。二是唯一偶素数且不满足模四同余。已有的两个例子与任何有限范围的排除结果都可与有限或无限两种情形并存。",
+        "correspondence": {
+          "conclusion": "冻结的闭合命题断言集合无限。验证其正向证明可定无限，验证其否定的证明可定有限。两方向都确定原问的答案。",
+          "correspondence": "固定上游把底数二的定义展开为素性及平方整除幂减一。二非零使这与同余等价。唯一可能被显式奇性删去的素数是二，而二的左侧余数为二，右侧余数为一。因此冻结集合和上游集合逐点相同。",
+          "definitions": "印刷页 433 的摘要将 Wieferich 素数定义为满足底数二同余的奇素数。模数为该素数的平方，指数是该素数减一，右端为一。第 0 节的费马商定义经乘回素数得到同一条件。",
+          "hypotheses": "自然数集合内涵式内的候选须同时为素数、奇数并满足同余。全式没有自由变量、混用底数或依赖费马大定理中的假设。",
+          "reviewer": "site-review-lsubeSe1wu8pzeamo11U34chH9vV4CJKHMs5XJcYAeU",
+          "scope": "限于底数二的无穷性。大于 3511 的例子、任何有限搜索上界、任意底数的无穷性、底数四十七的存在性和 Wilson 素数都各有独立范围。",
+          "source_statement": "Crandall、Dilcher 和 Pomerance 的 1997 年期刊定稿第 3 节印刷页 446 开头写道 “Are there infinitely many Wieferich primes, or any larger than 3511?”。条目 1103-030 和固定上游第 44 至 47 行都明确选取前一个独立问题。"
+        },
+        "dependencies": "冻结文件导入 Mathlib，使用 `Set.Infinite`、`Nat.Prime`、`Odd` 和 `Nat.ModEq`。上游定义及同余等价定理用于语义对照，上游无穷性声明中的 `sorry` 未提供已核验解答。",
+        "domains": "候选与比较界均为自然数，指数和模数亦在自然数中运算。素性保证自然数减一与通常的减一相符。",
+        "evidence": {
+          "audit_sha256": "9cd8188ee2594339dba8797b442f74cbd7072de1c1f0a21d9a9109b9dfdd6345",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9f728386cc7ef6fcea82359239df98c00560a67f290e0f344684dbeb0f977b2b"
+        },
+        "nonvacuity": "直接试除和模幂计算分别验证 1093 和 3511。两例证实所定义的集合有元素，答复无穷性需要覆盖所有自然数界。",
+        "preparer": "site-publication-f9d423b186fa6efae592cea8e8c695257b270d0f",
+        "reviewer": "site-review-lsubeSe1wu8pzeamo11U34chH9vV4CJKHMs5XJcYAeU",
+        "source_sha256": "a99bbf3a7f53bfe5cd3841d86b5d5c05d1a157766e0dbce3ccdf77c3b9ad3346",
+        "target_digest": "255449d8c51e51c96283b5d459e079c4051b138aeda51eafdefd31a918de9f95"
+      },
+      "source": {
+        "authors": [
+          "Richard Crandall",
+          "Karl Dilcher",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 3, Statistical considerations, first sentence, printed page 446. The abstract and Section 0 on printed page 433 define Wieferich primes.",
+        "path": "README.md",
+        "prior_credit": "Arthur Wieferich established the congruence as a necessary condition in the first case of Fermat’s Last Theorem. Waldemar Meissner found 1093 in 1913, and N. G. W. H. Beeger found 3511 in 1922. Crandall, Dilcher and Pomerance explicitly asked the infinitude question in their 1997 article. The earliest posing date remains undetermined.",
+        "revision": "f9d423b186fa6efae592cea8e8c695257b270d0f",
+        "sha256": "a99bbf3a7f53bfe5cd3841d86b5d5c05d1a157766e0dbce3ccdf77c3b9ad3346"
+      },
+      "state": "ready",
+      "target_digest": "255449d8c51e51c96283b5d459e079c4051b138aeda51eafdefd31a918de9f95"
     }
   }
 }
