@@ -9,5 +9,35 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-195254-AAB9-InfinitelyManyWieferichPrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "255449d8c51e51c96283b5d459e079c4051b138aeda51eafdefd31a918de9f95",
+      "source": {
+        "revision": "afc7305e8691370c3e369570840af130c8cf6b64",
+        "path": "README.md",
+        "sha256": "b3b1d299743db7b546c2ab1b9ced2a2dc7df5b99dca8afa6039dffa84a1de1fd",
+        "authors": [
+          "Richard Crandall",
+          "Karl Dilcher",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 3, Statistical considerations, first sentence, printed page 446. The abstract and Section 0 on printed page 433 define Wieferich primes.",
+        "prior_credit": "Arthur Wieferich established the congruence as a necessary condition in the first case of Fermat’s Last Theorem. Waldemar Meissner found 1093 in 1913, and N. G. W. H. Beeger found 3511 in 1922. Crandall, Dilcher and Pomerance explicitly asked the infinitude question in their 1997 article. The earliest posing date remains undetermined."
+      },
+      "reading": {
+        "en": {
+          "statement": "An odd prime $p$ is called a Wieferich prime if $2^{p-1} \\equiv 1 \\pmod{p^2}$.\n\nAre there infinitely many Wieferich primes?",
+          "title": "Infinitude of Wieferich primes",
+          "value": "The target fixes the base, primality and the prime-square congruence. A proof settles infinitude, and a proof of its negation settles finiteness."
+        },
+        "zh": {
+          "statement": "若奇素数 $p$ 满足 $2^{p-1} \\equiv 1 \\pmod{p^2}$，就称 $p$ 为 Wieferich 素数。\n\nWieferich 素数是否有无穷多个？",
+          "title": "Wieferich 素数的无穷性",
+          "value": "形式化目标明确固定底数、素性及模素数平方的同余。证明目标即可回答无穷性问题的肯定方向，证明其否定即可确定集合有限。"
+        }
+      }
+    }
+  }
 }
